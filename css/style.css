@@ -1,0 +1,154 @@
+body {
+  background-color: #f5f7fb;
+  font-family: Arial, sans-serif;
+  color: #252b3b;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  background-color: #3678e8;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 23px;
+}
+
+header h2 {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #3678e8;
+  border-color: #3678e8;
+}
+
+.btn-primary:hover {
+  background-color: #245fc5;
+  border-color: #245fc5;
+}
+
+.stat-card,
+.side-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.stat-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.blue-icon {
+  background-color: #e3edff;
+  color: #3678e8;
+}
+
+.orange-icon {
+  background-color: #fff0e1;
+  color: #ed9845;
+}
+
+.red-icon {
+  background-color: #ffe5e7;
+  color: #e45d6b;
+}
+
+.input-group-text {
+  border-right: none;
+}
+
+.input-group .form-control {
+  border-left: none;
+  padding: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #3678e8;
+  box-shadow: 0 0 0 0.15rem rgba(54, 120, 232, 0.12);
+}
+
+.empty-state {
+  background-color: white;
+  border-radius: 12px;
+}
+
+.empty-icon {
+  font-size: 42px;
+  color: #aeb8c9;
+  margin-bottom: 15px;
+}
+
+.contact-card {
+  background-color: white;
+  border-radius: 12px;
+  border: 1px solid #edf0f5;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.contact-name {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.contact-info {
+  font-size: 13px;
+  color: #818b9d;
+  margin-bottom: 7px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.contact-actions .btn {
+  font-size: 12px;
+}
+
+.contact-group {
+  display: inline-block;
+  background-color: #edf3ff;
+  color: #3678e8;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 11px;
+}
+
+.side-contact {
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+}
+
+.side-contact:last-child {
+  border-bottom: none;
+}
+
+.modal-content {
+  border: none;
+  border-radius: 12px;
+}
+
+@media (max-width: 576px) {
+  header h2 {
+    font-size: 19px;
+  }
+
+  .contact-card {
+    padding: 14px;
+  }
+}
